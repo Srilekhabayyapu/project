@@ -1,0 +1,6 @@
+patient_id,patient_name,patient_age,patient_gender,patient_address
+1,John Doe,30.0,male,123 Elm St.
+2,Jane Smith,32.5,female,
+3,Bob Johnson,32.5,male,789 Pine Road
+4,Emily Davis,35.0,female,321 Maple Blvd
+5,Michael Brown,50.0,male,654 Cedar Lane

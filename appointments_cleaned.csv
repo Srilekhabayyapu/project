@@ -1,0 +1,7 @@
+appointment_id,appointment_date,patient_id,doctor_id,diagnosis,bill_amount
+1001,2025-08-01,1,101,Hypertension,250.0
+1002,,2,102,Migraine,300.0
+1003,,3,103,Unknown,100.0
+1004,2025-08-12,4,101,Arrhythmia,250.0
+1005,2025-08-15,5,104,Cancer checkup,1000.0
+1006,,1,103,Pediatric consultation,80.0
